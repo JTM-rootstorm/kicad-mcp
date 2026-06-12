@@ -1,0 +1,9 @@
+{
+  "package": "kicad10_mcp_sprint_package",
+  "target": "KiCad 10.x attach-mode MCP harness on Gentoo",
+  "primary_api": "KiCad IPC via kicad-python/kipy",
+  "secondary_api": "kicad-cli for exports/reports",
+  "requires_headless_kicad11": false,
+  "mutation_default": "disabled",
+  "coverage_policy": "all public kipy symbols must be curated, generated, or explicitly classified"
+}

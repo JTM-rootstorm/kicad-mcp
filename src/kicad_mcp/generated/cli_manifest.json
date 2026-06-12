@@ -1,0 +1,901 @@
+{
+  "commands": [
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "fp"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [
+        {
+          "description": "Export utilities (svg)",
+          "name": "export"
+        },
+        {
+          "description": "Upgrades the footprint library to the current kicad version format",
+          "name": "upgrade"
+        }
+      ],
+      "usage": "Usage: kicad-cli fp [--help] {export,upgrade}"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "jobset"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [
+        {
+          "description": "Runs a jobset file",
+          "name": "run"
+        }
+      ],
+      "usage": "Usage: kicad-cli jobset [--help] {run}"
+    },
+    {
+      "allowed": false,
+      "blocked": false,
+      "command": [
+        "pcb"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [
+        {
+          "description": "Runs the Design Rules Check (DRC) on the PCB and creates a report",
+          "name": "drc"
+        },
+        {
+          "description": "Export utilities (Gerbers, drill, position files, etc)",
+          "name": "export"
+        },
+        {
+          "description": "Import a non-KiCad PCB file to KiCad format",
+          "name": "import"
+        },
+        {
+          "description": "Renders the PCB in 3D view to PNG or JPEG image",
+          "name": "render"
+        },
+        {
+          "description": "Upgrade the board file's format to the latest one",
+          "name": "upgrade"
+        }
+      ],
+      "usage": "Usage: kicad-cli pcb [--help] {drc,export,import,render,upgrade}"
+    },
+    {
+      "allowed": false,
+      "blocked": false,
+      "command": [
+        "sch"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [
+        {
+          "description": "Runs the Electrical Rules Check (ERC) on the schematic and creates a report",
+          "name": "erc"
+        },
+        {
+          "description": "Export utilities (netlist, pdf, bom, etc)",
+          "name": "export"
+        },
+        {
+          "description": "Upgrade the schematic file's format to the latest one",
+          "name": "upgrade"
+        }
+      ],
+      "usage": "Usage: kicad-cli sch [--help] {erc,export,upgrade}"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "sym"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [
+        {
+          "description": "Export utilities (svg)",
+          "name": "export"
+        },
+        {
+          "description": "Upgrades the symbol library to the current kicad version format",
+          "name": "upgrade"
+        }
+      ],
+      "usage": "Usage: kicad-cli sym [--help] {export,upgrade}"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "version"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: kicad-cli version [--help] [--format VAR]"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "fp",
+        "export"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [
+        {
+          "description": "Exports the footprint or entire footprint library to SVG",
+          "name": "svg"
+        }
+      ],
+      "usage": "Usage: fp export [--help] {svg}"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "fp",
+        "upgrade"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: fp upgrade [--help] [--output OUTPUT_DIR] [--force] INPUT_FILE_OR_DIR"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "jobset",
+        "run"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: jobset run [--help] [--stop-on-error] [--file JOB_FILE] [--output OUTPUT] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "drc"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: pcb drc [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--format FORMAT] [--all-track-errors] [--schematic-parity] [--units UNITS] [--severity-all] [--severity-error] [--severity-warning] [--severity-exclusions] [--exit-code-violations] [--refill-zones] [--save-board] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [
+        {
+          "description": "Export PDF",
+          "name": "3dpdf"
+        },
+        {
+          "description": "Export BREP",
+          "name": "brep"
+        },
+        {
+          "description": "Generate Drill Files",
+          "name": "drill"
+        },
+        {
+          "description": "Generate a DXF from a list of layers",
+          "name": "dxf"
+        },
+        {
+          "description": "Export the PCB in Gencad format",
+          "name": "gencad"
+        },
+        {
+          "description": "Plot multiple Gerbers for a PCB, including the ability to use stored board plot settings",
+          "name": "gerbers"
+        },
+        {
+          "description": "Export GLB (binary GLTF)",
+          "name": "glb"
+        },
+        {
+          "description": "No longer supported as of KiCad 10.0.",
+          "name": "hpgl"
+        },
+        {
+          "description": "Export the PCB in IPC-2581 format",
+          "name": "ipc2581"
+        },
+        {
+          "description": "Generate IPC-D-356 netlist file",
+          "name": "ipcd356"
+        },
+        {
+          "description": "Export the PCB in ODB++ format",
+          "name": "odb"
+        },
+        {
+          "description": "Generate PDF from a list of layers",
+          "name": "pdf"
+        },
+        {
+          "description": "Export PLY",
+          "name": "ply"
+        },
+        {
+          "description": "Generate Position File",
+          "name": "pos"
+        },
+        {
+          "description": "Generate Postscript from a list of layers",
+          "name": "ps"
+        },
+        {
+          "description": "Generate a board statistics report",
+          "name": "stats"
+        },
+        {
+          "description": "Export STEP",
+          "name": "step"
+        },
+        {
+          "description": "Export STL",
+          "name": "stl"
+        },
+        {
+          "description": "Export STEPZ",
+          "name": "stpz"
+        },
+        {
+          "description": "Generate SVG outputs of a given layer list",
+          "name": "svg"
+        },
+        {
+          "description": "Export U3D",
+          "name": "u3d"
+        },
+        {
+          "description": "Export VRML",
+          "name": "vrml"
+        },
+        {
+          "description": "Export XAO",
+          "name": "xao"
+        }
+      ],
+      "usage": "Usage: pcb export [--help] {3dpdf,brep,drill,dxf,gencad,gerbers,glb,hpgl,ipc2581,ipcd356,odb,pdf,ply,pos,ps,stats,step,stl,stpz,svg,u3d,vrml,xao}"
+    },
+    {
+      "allowed": false,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "import"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: pcb import [--help] [--output OUTPUT_FILE] [--format FORMAT] [--report-format FORMAT] [--report-file FILE] INPUT_FILE"
+    },
+    {
+      "allowed": false,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "render"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: pcb render [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--width WIDTH] [--height HEIGHT] [--side SIDE] [--background BG] [--quality QUALITY] [--preset PRESET] [--use-board-stackup-colors VAR] [--floor] [--perspective] [--zoom ZOOM] [--pan VECTOR] [--pivot PIVOT] [--rotate ANGLES] [--light-top COLOR] [--light-bottom COLOR] [--light-side COLOR] [--light-camera COLOR] [--light-side-elevation ANGLE] INPUT_FILE"
+    },
+    {
+      "allowed": false,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "upgrade"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: pcb upgrade [--help] [--force] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "sch",
+        "erc"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: sch erc [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--format VAR] [--units VAR] [--severity-all] [--severity-error] [--severity-warning] [--severity-exclusions] [--exit-code-violations] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "sch",
+        "export"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [
+        {
+          "description": "Generate a Bill of Materials (BOM)",
+          "name": "bom"
+        },
+        {
+          "description": "Export DXF",
+          "name": "dxf"
+        },
+        {
+          "description": "Export HPGL",
+          "name": "hpgl"
+        },
+        {
+          "description": "Export a netlist",
+          "name": "netlist"
+        },
+        {
+          "description": "Export PDF",
+          "name": "pdf"
+        },
+        {
+          "description": "Export PS",
+          "name": "ps"
+        },
+        {
+          "description": "Export the legacy BOM XML format used in the schematic editor with Python scripts",
+          "name": "python-bom"
+        },
+        {
+          "description": "Export SVG",
+          "name": "svg"
+        }
+      ],
+      "usage": "Usage: sch export [--help] {bom,dxf,hpgl,netlist,pdf,ps,python-bom,svg}"
+    },
+    {
+      "allowed": false,
+      "blocked": false,
+      "command": [
+        "sch",
+        "upgrade"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: sch upgrade [--help] [--force] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "sym",
+        "export"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [
+        {
+          "description": "Exports the symbol or entire symbol library to SVG",
+          "name": "svg"
+        }
+      ],
+      "usage": "Usage: sym export [--help] {svg}"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "sym",
+        "upgrade"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: sym upgrade [--help] [--output OUTPUT_FILE_OR_DIR] [--force] INPUT_FILE_OR_DIR"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "fp",
+        "export",
+        "svg"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export svg [--help] [--output OUTPUT_DIR] [--layers LAYER_LIST] [--define-var KEY=VALUE]... [--theme VAR] [--footprint FOOTPRINT_NAME] [--sketch-pads-on-fab-layers] [--hide-DNP-footprints-on-fab-layers] [--sketch-DNP-footprints-on-fab-layers] [--crossout-DNP-footprints-on-fab-layers] [--black-and-white] INPUT_FILE_OR_DIR"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "3dpdf"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export 3dpdf [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--force] [--no-unspecified] [--no-dnp] [--variant VAR]... [--grid-origin] [--drill-origin] [--subst-models] [--board-only] [--cut-vias-in-body] [--no-board-body] [--no-components] [--component-filter VAR] [--include-tracks] [--include-pads] [--include-zones] [--include-inner-copper] [--include-silkscreen] [--include-soldermask] [--fuse-shapes] [--fill-all-vias] [--no-extra-pad-thickness] [--min-distance MIN_DIST] [--net-filter VAR] [--user-origin VAR] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "brep"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export brep [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--force] [--no-unspecified] [--no-dnp] [--variant VAR]... [--grid-origin] [--drill-origin] [--subst-models] [--board-only] [--cut-vias-in-body] [--no-board-body] [--no-components] [--component-filter VAR] [--include-tracks] [--include-pads] [--include-zones] [--include-inner-copper] [--include-silkscreen] [--include-soldermask] [--fuse-shapes] [--fill-all-vias] [--no-extra-pad-thickness] [--min-distance MIN_DIST] [--net-filter VAR] [--user-origin VAR] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "drill"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export drill [--help] [--output OUTPUT_DIR] [--format FORMAT] [--drill-origin DRILL_ORIGIN] [--excellon-zeros-format ZEROS_FORMAT] [--excellon-oval-format OVAL_FORMAT] [--excellon-units UNITS] [--excellon-mirror-y] [--excellon-min-header] [--excellon-separate-th] [--generate-map] [--generate-report] [--report-path REPORT_FILE] [--generate-tenting] [--map-format MAP_FORMAT] [--gerber-precision VAR] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "dxf"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export dxf [--help] [--output OUTPUT_DIR] [--layers LAYER_LIST] [--common-layers COMMON_LAYER_LIST] [--drawing-sheet SHEET_PATH] [--define-var KEY=VALUE]... [--exclude-refdes] [--exclude-value] [--sketch-pads-on-fab-layers] [--hide-DNP-footprints-on-fab-layers] [--sketch-DNP-footprints-on-fab-layers] [--crossout-DNP-footprints-on-fab-layers] [--subtract-soldermask] [--use-contours] [--use-drill-origin] [--include-border-title] [--output-units UNITS] [--drill-shape-opt VAR] [--mode-single] [--mode-multi] [--scale SCALE] [--check-zones] [--variant VAR]... INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "gencad"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export gencad [--help] [--output OUTPUT_DIR] [--define-var KEY=VALUE]... [--flip-bottom-pads] [--unique-pins] [--unique-footprints] [--use-drill-origin] [--store-origin-coord] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "gerbers"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export gerbers [--help] [--output OUTPUT_DIR] [--layers LAYER_LIST] [--common-layers COMMON_LAYER_LIST] [--drawing-sheet SHEET_PATH] [--define-var KEY=VALUE]... [--exclude-refdes] [--exclude-value] [--include-border-title] [--sketch-pads-on-fab-layers] [--hide-DNP-footprints-on-fab-layers] [--sketch-DNP-footprints-on-fab-layers] [--crossout-DNP-footprints-on-fab-layers] [--no-x2] [--no-netlist] [--subtract-soldermask] [--disable-aperture-macros] [--use-drill-file-origin] [--precision PRECISION] [--no-protel-ext] [--check-zones] [--variant VAR]... [--board-plot-params] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "glb"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export glb [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--force] [--no-unspecified] [--no-dnp] [--variant VAR]... [--grid-origin] [--drill-origin] [--subst-models] [--board-only] [--cut-vias-in-body] [--no-board-body] [--no-components] [--component-filter VAR] [--include-tracks] [--include-pads] [--include-zones] [--include-inner-copper] [--include-silkscreen] [--include-soldermask] [--fuse-shapes] [--fill-all-vias] [--no-extra-pad-thickness] [--min-distance MIN_DIST] [--net-filter VAR] [--user-origin VAR] INPUT_FILE"
+    },
+    {
+      "allowed": false,
+      "blocked": true,
+      "command": [
+        "pcb",
+        "export",
+        "hpgl"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export hpgl [--help] [--output OUTPUT_DIR] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "ipc2581"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export ipc2581 [--help] [--output OUTPUT_FILE] [--drawing-sheet SHEET_PATH] [--define-var KEY=VALUE]... [--precision PRECISION] [--compress] [--version VAR] [--units VAR] [--bom-col-int-id FIELD_NAME] [--bom-col-mfg-pn FIELD_NAME] [--bom-col-mfg FIELD_NAME] [--bom-col-dist-pn FIELD_NAME] [--bom-col-dist FIELD_NAME] [--bom-rev REVISION] [--variant VAR]... INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "ipcd356"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export ipcd356 [--help] [--output OUTPUT_FILE] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "odb"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export odb [--help] [--output OUTPUT_FILE] [--drawing-sheet SHEET_PATH] [--define-var KEY=VALUE]... [--precision PRECISION] [--compression VAR] [--units VAR] [--variant VAR]... INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "pdf"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export pdf [--help] [--output OUTPUT_DIR] [--layers LAYER_LIST] [--common-layers COMMON_LAYER_LIST] [--drawing-sheet SHEET_PATH] [--define-var KEY=VALUE]... [--mirror] [--exclude-refdes] [--exclude-value] [--include-border-title] [--subtract-soldermask] [--sketch-pads-on-fab-layers] [--hide-DNP-footprints-on-fab-layers] [--sketch-DNP-footprints-on-fab-layers] [--crossout-DNP-footprints-on-fab-layers] [--negative] [--black-and-white] [--theme THEME_NAME] [--drill-shape-opt VAR] [--mode-single] [--mode-separate] [--mode-multipage] [--scale SCALE] [--bg-color COLOR] [--check-zones] [--variant VAR]... INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "ply"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export ply [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--force] [--no-unspecified] [--no-dnp] [--variant VAR]... [--grid-origin] [--drill-origin] [--subst-models] [--board-only] [--cut-vias-in-body] [--no-board-body] [--no-components] [--component-filter VAR] [--include-tracks] [--include-pads] [--include-zones] [--include-inner-copper] [--include-silkscreen] [--include-soldermask] [--fuse-shapes] [--fill-all-vias] [--no-extra-pad-thickness] [--min-distance MIN_DIST] [--net-filter VAR] [--user-origin VAR] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "pos"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export pos [--help] [--output OUTPUT_FILE] [--side VAR] [--format FORMAT] [--units UNITS] [--bottom-negate-x] [--use-drill-file-origin] [--smd-only] [--exclude-fp-th] [--exclude-dnp] [--gerber-board-edge] [--variant VAR]... INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "ps"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export ps [--help] [--output OUTPUT_DIR] [--layers LAYER_LIST] [--common-layers COMMON_LAYER_LIST] [--drawing-sheet SHEET_PATH] [--define-var KEY=VALUE]... [--mirror] [--exclude-refdes] [--exclude-value] [--include-border-title] [--subtract-soldermask] [--sketch-pads-on-fab-layers] [--hide-DNP-footprints-on-fab-layers] [--sketch-DNP-footprints-on-fab-layers] [--crossout-DNP-footprints-on-fab-layers] [--negative] [--black-and-white] [--theme THEME_NAME] [--drill-shape-opt VAR] [--mode-single] [--mode-multi] [--track-width-correction TRACK_COR] [--x-scale-factor X_SCALE] [--y-scale-factor Y_SCALE] [--force-a4] [--scale SCALE] [--check-zones] [--variant VAR]... INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "stats"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export stats [--help] [--output OUTPUT_FILE] [--format FORMAT] [--units UNITS] [--exclude-footprints-without-pads] [--subtract-holes-from-board] [--subtract-holes-from-copper] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "step"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export step [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--force] [--no-unspecified] [--no-dnp] [--variant VAR]... [--grid-origin] [--drill-origin] [--subst-models] [--board-only] [--cut-vias-in-body] [--no-board-body] [--no-components] [--component-filter VAR] [--include-tracks] [--include-pads] [--include-zones] [--include-inner-copper] [--include-silkscreen] [--include-soldermask] [--fuse-shapes] [--fill-all-vias] [--no-extra-pad-thickness] [--min-distance MIN_DIST] [--net-filter VAR] [--no-optimize-step] [--user-origin VAR] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "stl"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export stl [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--force] [--no-unspecified] [--no-dnp] [--variant VAR]... [--grid-origin] [--drill-origin] [--subst-models] [--board-only] [--cut-vias-in-body] [--no-board-body] [--no-components] [--component-filter VAR] [--include-tracks] [--include-pads] [--include-zones] [--include-inner-copper] [--include-silkscreen] [--include-soldermask] [--fuse-shapes] [--fill-all-vias] [--no-extra-pad-thickness] [--min-distance MIN_DIST] [--net-filter VAR] [--user-origin VAR] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "stpz"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export stpz [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--force] [--no-unspecified] [--no-dnp] [--variant VAR]... [--grid-origin] [--drill-origin] [--subst-models] [--board-only] [--cut-vias-in-body] [--no-board-body] [--no-components] [--component-filter VAR] [--include-tracks] [--include-pads] [--include-zones] [--include-inner-copper] [--include-silkscreen] [--include-soldermask] [--fuse-shapes] [--fill-all-vias] [--no-extra-pad-thickness] [--min-distance MIN_DIST] [--net-filter VAR] [--no-optimize-step] [--user-origin VAR] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "svg"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export svg [--help] [--output OUTPUT_DIR] [--layers LAYER_LIST] [--common-layers COMMON_LAYER_LIST] [--drawing-sheet SHEET_PATH] [--define-var KEY=VALUE]... [--subtract-soldermask] [--mirror] [--theme THEME_NAME] [--negative] [--black-and-white] [--sketch-pads-on-fab-layers] [--hide-DNP-footprints-on-fab-layers] [--sketch-DNP-footprints-on-fab-layers] [--crossout-DNP-footprints-on-fab-layers] [--page-size-mode MODE] [--fit-page-to-board] [--exclude-drawing-sheet] [--drill-shape-opt SHAPE_OPTION] [--mode-single] [--mode-multi] [--scale SCALE] [--check-zones] [--variant VAR]... INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "u3d"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export u3d [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--force] [--no-unspecified] [--no-dnp] [--variant VAR]... [--grid-origin] [--drill-origin] [--subst-models] [--board-only] [--cut-vias-in-body] [--no-board-body] [--no-components] [--component-filter VAR] [--include-tracks] [--include-pads] [--include-zones] [--include-inner-copper] [--include-silkscreen] [--include-soldermask] [--fuse-shapes] [--fill-all-vias] [--no-extra-pad-thickness] [--min-distance MIN_DIST] [--net-filter VAR] [--user-origin VAR] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "vrml"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export vrml [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--force] [--no-unspecified] [--no-dnp] [--variant VAR]... [--user-origin VAR] [--units VAR] [--models-dir VAR] [--models-relative] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "pcb",
+        "export",
+        "xao"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export xao [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--force] [--no-unspecified] [--no-dnp] [--variant VAR]... [--grid-origin] [--drill-origin] [--subst-models] [--board-only] [--cut-vias-in-body] [--no-board-body] [--no-components] [--component-filter VAR] [--include-tracks] [--include-pads] [--include-zones] [--include-inner-copper] [--include-silkscreen] [--include-soldermask] [--fuse-shapes] [--fill-all-vias] [--no-extra-pad-thickness] [--min-distance MIN_DIST] [--net-filter VAR] [--user-origin VAR] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "sch",
+        "export",
+        "bom"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export bom [--help] [--output OUTPUT_FILE] [--variant VAR]... [--preset PRESET] [--format-preset FMT_PRESET] [--fields FIELDS] [--labels LABELS] [--group-by GROUP_BY] [--sort-field SORT_BY] [--sort-asc VAR] [--filter FILTER] [--exclude-dnp] [--include-excluded-from-bom] [--field-delimiter FIELD_DELIM] [--string-delimiter STR_DELIM] [--ref-delimiter REF_DELIM] [--ref-range-delimiter REF_RANGE_DELIM] [--keep-tabs] [--keep-line-breaks] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "sch",
+        "export",
+        "dxf"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export dxf [--help] [--output OUTPUT_DIR] [--drawing-sheet SHEET_PATH] [--define-var KEY=VALUE]... [--variant VAR]... [--theme THEME_NAME] [--black-and-white] [--exclude-drawing-sheet] [--default-font VAR] [--draw-hop-over] [--pages PAGE_LIST] INPUT_FILE"
+    },
+    {
+      "allowed": false,
+      "blocked": true,
+      "command": [
+        "sch",
+        "export",
+        "hpgl"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export hpgl [--help] [--output OUTPUT_DIR] [--drawing-sheet SHEET_PATH] [--define-var KEY=VALUE]... [--variant VAR]... [--theme THEME_NAME] [--black-and-white] [--exclude-drawing-sheet] [--default-font VAR] [--draw-hop-over] [--pages PAGE_LIST] [--pen-size PEN_SIZE] [--origin ORIGIN] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "sch",
+        "export",
+        "netlist"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export netlist [--help] [--output OUTPUT_FILE] [--variant VAR]... [--format FORMAT] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "sch",
+        "export",
+        "pdf"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export pdf [--help] [--output OUTPUT_FILE] [--drawing-sheet SHEET_PATH] [--define-var KEY=VALUE]... [--variant VAR]... [--theme THEME_NAME] [--black-and-white] [--exclude-drawing-sheet] [--default-font VAR] [--draw-hop-over] [--exclude-pdf-property-popups] [--exclude-pdf-hierarchical-links] [--exclude-pdf-metadata] [--no-background-color] [--pages PAGE_LIST] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "sch",
+        "export",
+        "ps"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export ps [--help] [--output OUTPUT_DIR] [--drawing-sheet SHEET_PATH] [--define-var KEY=VALUE]... [--variant VAR]... [--theme THEME_NAME] [--black-and-white] [--exclude-drawing-sheet] [--default-font VAR] [--draw-hop-over] [--no-background-color] [--pages PAGE_LIST] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "sch",
+        "export",
+        "python-bom"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export python-bom [--help] [--output OUTPUT_FILE] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "sch",
+        "export",
+        "svg"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export svg [--help] [--output OUTPUT_DIR] [--drawing-sheet SHEET_PATH] [--define-var KEY=VALUE]... [--variant VAR]... [--theme THEME_NAME] [--black-and-white] [--exclude-drawing-sheet] [--default-font VAR] [--draw-hop-over] [--no-background-color] [--pages PAGE_LIST] INPUT_FILE"
+    },
+    {
+      "allowed": true,
+      "blocked": false,
+      "command": [
+        "sym",
+        "export",
+        "svg"
+      ],
+      "description": null,
+      "returncode": 0,
+      "subcommands": [],
+      "usage": "Usage: export svg [--help] [--output OUTPUT_DIR] [--theme THEME_NAME] [--symbol SYMBOL] [--black-and-white] [--include-hidden-pins] [--include-hidden-fields] INPUT_FILE"
+    }
+  ],
+  "help_result": {
+    "data": {
+      "allowed": true,
+      "args": [
+        "/usr/bin/kicad-cli",
+        "--help"
+      ],
+      "blocked": false,
+      "command": [],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "Usage: kicad-cli [--version] [--help] {fp,jobset,pcb,sch,sym,version}\n\nOptional arguments:\n  -v, --version  prints version information and exits \n  -h, --help     Shows help message and exits \n\nSubcommands:\n  fp            Footprint and Footprint Libraries\n  jobset        Jobset\n  pcb           PCB\n  sch           Schematics\n  sym           Symbol and Symbol Libraries\n  version       Reports the version info in various formats\n",
+      "subcommands": [
+        {
+          "description": "Footprint and Footprint Libraries",
+          "name": "fp"
+        },
+        {
+          "description": "Jobset",
+          "name": "jobset"
+        },
+        {
+          "description": "PCB",
+          "name": "pcb"
+        },
+        {
+          "description": "Schematics",
+          "name": "sch"
+        },
+        {
+          "description": "Symbol and Symbol Libraries",
+          "name": "sym"
+        },
+        {
+          "description": "Reports the version info in various formats",
+          "name": "version"
+        }
+      ]
+    },
+    "ok": true
+  },
+  "version_result": {
+    "data": {
+      "args": [
+        "/usr/bin/kicad-cli",
+        "version"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "10.0.0\n"
+    },
+    "ok": true
+  }
+}
